@@ -1,41 +1,93 @@
 
-<!DOCTYPE html>
-<html>
-<head>
-    <title>ShopEasy</title>
-    <link rel="stylesheet" href="Experiment6.css">
-</head>
-<body>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    <div id="main">
+html, body{
+    height: 100%;
+    width: 100%;
+}
 
-        <div id="header">
-            <h2>ShopEasy</h2>
-        </div>
+#main{
+    height: 90vh;
+    width: 90%;
+    border: 2px solid black;
+    margin: 20px auto;
+    background-color: #f5f6fa;
+    padding: 10px;
+}
 
-        <div id="content">
+#header{
+    height: 12%;
+    width: 100%;
+    background-color: #222;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial;
+}
 
-            <div id="card">
+#content{
+    height: 88%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
-                <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTZ2TLXBMbVEsms s3cCKANZyJSSrc4hMl28zT-mJtQKSmVa6XuwV0MAZz_Va5rKdhCnVhbJqN1tYSRJUgTw1_X0jgmJjUxkp3NVsSKihBSOORloI1BUEuZ_A5sirA95TXlRF1TDw&usqp=CAc" alt="Classic Cotton T-Shirt">
+#card{
+    width: 300px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    font-family: Arial;
+}
 
-                <h3>Classic Cotton T-Shirt</h3>
+#card img{
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    background-color: #eee;
+}
 
-                <p>Soft, breathable cotton. Regular fit.
-                Available in multiple colors.</p>
+#card h3{
+    font-size: 14px;
+    margin-top: 8px;
+}
 
-                <div id="price">
-                    <b>₹799</b>
-                    <del>₹1,499</del>
-                </div>
+#card p{
+    font-size: 11px;
+    color: gray;
+    margin-top: 5px;
+}
 
-                <button>Add to Cart</button>
+#price{
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
 
-            </div>
+#price b{
+    color: green;
+}
 
-        </div>
+#price del{
+    color: gray;
+    margin-left: 8px;
+}
 
-    </div>
+button{
+    width: 100%;
+    padding: 10px;
+    background-color: #0073d9;
+    color: white;
+    border: none;
+    border-radius: 3px;
+}
 
-</body>
-</html>
+button:hover{
+    background-color: #0055aa;
+}
