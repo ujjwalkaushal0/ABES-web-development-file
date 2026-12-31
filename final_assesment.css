@@ -1,0 +1,188 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            padding: 30px;
+        }
+
+        
+        header {
+            background-color: #102b4e;
+            color: white;
+            padding: 15px;
+            border: 3px solid #8ba3bd;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        
+        nav {
+            background-color: #15375e;
+            padding: 12px;
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .subtitle {
+            color: #777;
+            margin: 10px 0;
+            font-size: 14px;
+        }
+
+        /* Product Box */
+        .product {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            background-color: #fff;
+            border: 2px solid #c5cbd1;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 20px;
+        }
+
+        /* Laptop Image Area */
+        .laptop {
+            width: 45%;
+            text-align: center;
+        }
+
+        .screen {
+            width: 220px;
+            height: 130px;
+            background-color: #1263b5;
+            border: 8px solid #26384b;
+            border-radius: 10px;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .circle {
+            width: 90px;
+            height: 90px;
+            background-color: #42b6d4;
+            border-radius: 50%;
+        }
+
+        .base {
+            width: 250px;
+            height: 12px;
+            background-color: #b5b9bd;
+            margin: auto;
+            clip-path: polygon(10% 0, 90% 0, 100% 100%, 0 100%);
+        }
+
+        /* Product Information */
+        .details {
+            flex: 1;
+        }
+
+        .details h2 {
+            color: #17283b;
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+        .details p {
+            color: #555;
+            margin-bottom: 18px;
+            font-size: 14px;
+        }
+
+        .details h3 {
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .details ul {
+            padding-left: 20px;
+            color: #444;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        /* Price and Buttons */
+        .bottom {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+
+        .price {
+            color: #a23c35;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .buy {
+            background-color: #0878bd;
+        }
+
+        .cart {
+            background-color: #df9635;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .product {
+                flex-direction: column;
+                text-align: center;
+                margin: 10px 0;
+            }
+
+            .laptop {
+                width: 100%;
+            }
+
+            .details ul {
+                text-align: left;
+            }
+
+            .bottom {
+                justify-content: center;
+            }
+        }
