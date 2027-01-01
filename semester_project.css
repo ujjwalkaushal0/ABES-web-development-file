@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Search Section */
+.search {
+    text-align: center;
+    padding: 40px;
+    background-color: #e3eaf2;
+}
+
+.search h2 {
+    margin-bottom: 10px;
+}
+
+.search input {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid gray;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #ff6600;
+    color: white;
+    borde…
