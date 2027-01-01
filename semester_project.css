@@ -1,4 +1,4 @@
-* {
+*  {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -50,4 +50,60 @@ button {
     padding: 10px 15px;
     background-color: #ff6600;
     color: white;
-    borde…
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #cc5200;
+}
+
+/* Products Section */
+.products {
+    text-align: center;
+    padding: 30px;
+}
+
+.products h2 {
+    margin-bottom: 25px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    background-color: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px gray;
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.product-card h3 {
+    margin: 12px 0;
+}
+
+.product-card p {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
