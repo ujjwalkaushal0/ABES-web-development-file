@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            margin: 30px;
+            padding: 20px;
+        }
+
+        .container {
+            border: 2px solid black;
+            padding: 20px;
+            min-height: 500px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        hr {
+            margin: 20px 0;
+        }
+
+        label {
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        input, select, textarea {
+            font-family: Arial, sans-serif;
+        }
+
+        textarea {
+            width: 280px;
+            height: 55px;
+            display: block;
+        }
+
+        .buttons {
+            margin-top: 15px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Student Registration Form</h1>
+
+    <hr>
+
+    <form>
+
+        <label>
+            Full Name:
+            <input type="text" name="fullname"
+                   placeholder="Enter your full name" required>
+        </label>
+
+        <br>
+
+        <label>
+            Email:
+            <input type="email" name="email"
+                   placeholder="Enter valid email address" required>
+        </label>
+
+        <br>
+
+        <label>
+            Password:
+            <input type="password" name="password"
+                   placeholder="Enter password" required>
+        </label>
+
+        <br>
+
+        <label>Gender:</label>
+
+        <input type="radio" name="gender" value="Male">
+        Male
+
+        <input type="radio" name="gender" value="Female">
+        Female
+
+        <input type="radio" name="gender" value="Other">
+        Other
+
+        <br><br>
+
+        <label>
+            Course:
+            <select name="course" required>
+                <option value="">-- Select Course --</option>
+                <option value="BCA">BCA</option>
+                <option value="BBA">BBA</option>
+                <option value="B.Tech">B.Tech</option>
+                <option value="MCA">MCA</option>
+            </select>
+        </label>
+
+        <br>
+
+        <label>
+            Contact No:
+            <input type="tel" name="contact"
+                   placeholder="Enter phone number">
+        </label>
+
+        <br>
+
+        <label>Address:</label>
+
+        <textarea name="address"
+                  placeholder="Enter your address"></textarea>
+
+        <div class="buttons">
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear">
+        </div>
+
+    </form>
+
+    <hr>
+
+    <footer>
+        &copy; 2025 Student Registration Portal
+    </footer>
+
+</div>
+
+</body>
+</html>
